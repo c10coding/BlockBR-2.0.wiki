@@ -1,0 +1,1 @@
+Feel free to join my [discord](https://discord.gg/E9PTGF9) if you are having any issues with the plugin. You can also create an [issue](https://github.com/c10coding/BlockBR-2.0/issues)
