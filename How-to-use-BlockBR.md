@@ -32,6 +32,8 @@ To disable a certain reward you have to set the reward to the corresponding valu
 
 **_Don't know what # to put? Do_**`/bbr tier info <tier you want to remove a reward from>` 
 
+Now, let's say you want to add or edit a reward. Refer to the [reward commands](https://github.com/c10coding/BlockBR-2.0/wiki/Commands#reward-commands) to see how you can do so!
+
 
 
 
