@@ -19,7 +19,7 @@ This is a complete run-down of all the commands in this plugin
   * `/bbr group remove <group name>:` Deletes the desired group
   * `/bbr groupList:` Shows you all the groups
   * `/bbr group tierList <group name>:` Shows you all the tiers within a desired group
-  * `/bbr group rename <group name> <new group name>: Renames the desired tier`
+  * `/bbr group rename <group name> <new group name>:` Renames the desired tier
   ## Other commands:
   * `/bbr menu:` Pulls up the GUI menu
   * `/bbr changeType <"all" | "group" | "onebyone">:` Changes the mine type
