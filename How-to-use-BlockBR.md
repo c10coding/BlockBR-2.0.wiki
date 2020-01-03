@@ -26,7 +26,11 @@ _**You do not have to use all these rewards at the same time**_.
 
 To disable a certain reward you have to set the reward to the corresponding value:
  * Money - **_False_** or **_0_**
- * 
+ * Crate - **_False_**
+ * Items - You just have to remove all the items. You can do with the commands `/bbr rewardremove <tier name> <"item"> <# of item in list>`
+ * Commands - You just have to remove all the commands. You can do this with the command `/bbr rewardremove <tier name> <"command"> <# of command in list>`
+
+**_Don't know what # to put? Do_**`/bbr tier info <tier you want to remove a reward from>` 
 
 
 
