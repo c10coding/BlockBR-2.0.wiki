@@ -1,5 +1,3 @@
-
-![](https://drive.google.com/file/d/1zr00Ki9FqxCv1p6HUVsOxhAkflEyXrQx/view?usp=sharing)
 # Commands
 This is a complete run-down of all the commands in this plugin
   ## Tier commands:
