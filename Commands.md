@@ -1,4 +1,3 @@
-# Commands
 This is a complete run-down of all the commands in this plugin
   ## Tier commands:
   * `/bbr tier add <tier name>:` Creates a new tier
