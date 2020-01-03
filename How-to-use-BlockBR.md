@@ -34,6 +34,8 @@ To disable a certain reward you have to set the reward to the corresponding valu
 
 Now, let's say you want to add or edit a reward. Refer to the [reward commands](https://github.com/c10coding/BlockBR-2.0/wiki/Commands#reward-commands) to see how you can do so!
 
+**_Keep in mind that you WILL need CrateReloaded in order to use the Crate rewards_**
+
 
 
 
