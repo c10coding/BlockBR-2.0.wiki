@@ -1,7 +1,7 @@
 # Post-installation
 If you're looking at this section, you most likely have already successfully installed the plugin and setup the MYSQL database, if not please refer back to the repository [home page](https://github.com/c10coding/BlockBR-2.0#installation).
 ## How to use the plugin
-Don't want to read all this junk? Go watch my youtube video on how to use the plugin!
+Don't want to read all this junk? Go watch my [YouTube video](https://www.youtube.com/watch?v=gxaXCYhGJGw&feature=youtu.be) on how to use the plugin!
 ### Creating tiers
 First, you're going to want to create all the tiers you're going to need. You can do this by using the command `/bbr tier add <tier name>`. The tier name **_does not matter_**. It can be anything. This creates a new tier in the config and in the database. Once you make all the tiers you need, you are going to need to set the material of each tier
 ### Editing the material
